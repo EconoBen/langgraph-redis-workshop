@@ -1,0 +1,30 @@
+flowchart TD
+    Start([User Query]) --> TokenizeNew[Tokenize Query]
+    TokenizeNew --> FetchCache{Fetch All<br/>Cached Queries<br/>from Redis}
+
+    FetchCache -->|For each cached query| TokenizeCached[Tokenize<br/>Cached Query]
+    TokenizeCached --> CalcSim[Calculate Similarity<br/>Jaccard or Cosine]
+
+    CalcSim --> CheckThreshold{Similarity ≥<br/>Threshold?}
+
+    CheckThreshold -->|Yes: Cache Hit| ReturnCached[Return Cached<br/>Response]
+    CheckThreshold -->|No: Keep Searching| NextQuery{More<br/>Queries?}
+
+    NextQuery -->|Yes| TokenizeCached
+    NextQuery -->|No: Cache Miss| CallLLM[Call LLM API]
+
+    CallLLM --> StoreRedis[Store Query +<br/>Response in Redis<br/>with TTL]
+    StoreRedis --> ReturnNew[Return New<br/>Response]
+
+    ReturnCached --> End([Response to User])
+    ReturnNew --> End
+
+    classDef cacheHit fill:#d4edda,stroke:#28a745,stroke-width:2px
+    classDef cacheMiss fill:#f8d7da,stroke:#dc3545,stroke-width:2px
+    classDef decision fill:#fff3cd,stroke:#ffc107,stroke-width:2px
+    classDef process fill:#d1ecf1,stroke:#17a2b8,stroke-width:2px
+
+    class ReturnCached cacheHit
+    class CallLLM,StoreRedis cacheMiss
+    class CheckThreshold,NextQuery,FetchCache decision
+    class TokenizeNew,TokenizeCached,CalcSim process

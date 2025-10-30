@@ -1,0 +1,48 @@
+graph TB
+    subgraph StateGraph["StateGraph (Computational Architecture)"]
+        direction TB
+        State["State<br/>(TypedDict)"]
+        NodeA["Node 1<br/>(Transform State)"]
+        NodeB["Node 2<br/>(Transform State)"]
+        NodeC["Node 3<br/>(Transform State)"]
+
+        State --> NodeA
+        NodeA -->|Edge| NodeB
+        NodeB -->|Edge| NodeC
+        NodeC --> State
+    end
+
+    subgraph Persistence["Persistence Layer"]
+        direction TB
+        Checkpointer["Checkpointer<br/>(Conversation State)"]
+        Thread1["Thread 1"]
+        Thread2["Thread 2"]
+        ThreadN["Thread N"]
+
+        Checkpointer --> Thread1
+        Checkpointer --> Thread2
+        Checkpointer --> ThreadN
+    end
+
+    subgraph Memory["Semantic Memory Layer"]
+        direction TB
+        Store["Store<br/>(Long-term Facts)"]
+        NS1["Namespace: user_facts"]
+        NS2["Namespace: session_data"]
+        NSN["Namespace: domain_knowledge"]
+
+        Store --> NS1
+        Store --> NS2
+        Store --> NSN
+    end
+
+    StateGraph <-->|Persists state for| Persistence
+    StateGraph <-->|Retrieves/stores facts| Memory
+
+    classDef graphBox fill:#e1f5ff,stroke:#0066cc,stroke-width:2px
+    classDef persistBox fill:#fff4e1,stroke:#cc7a00,stroke-width:2px
+    classDef memoryBox fill:#f0e1ff,stroke:#7a00cc,stroke-width:2px
+
+    class StateGraph graphBox
+    class Persistence persistBox
+    class Memory memoryBox
