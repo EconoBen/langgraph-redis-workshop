@@ -1,0 +1,37 @@
+graph TB
+    subgraph "User Interaction"
+        User[User Query]
+        Response[Agent Response]
+    end
+
+    subgraph "LangGraph Agent"
+        Query[Process Query]
+        Agent[LLM Processing]
+        Output[Generate Response]
+    end
+
+    subgraph "Memory Layer"
+        subgraph "Short-Term Memory"
+            Check[Checkpointer<br/>Thread-scoped<br/>Conversation History]
+        end
+
+        subgraph "Long-Term Memory"
+            Store[Store<br/>Cross-thread<br/>Semantic Facts]
+        end
+    end
+
+    User -->|1. Input| Query
+    Query -->|2. Retrieve Context| Check
+    Query -->|3. Retrieve Facts| Store
+    Check -->|Recent Messages| Agent
+    Store -->|Relevant Facts| Agent
+    Agent -->|4. Generate| Output
+    Output -->|5. Save State| Check
+    Output -->|6. Extract & Store| Store
+    Output -->|7. Return| Response
+
+    style Check fill:#4A90E2,stroke:#2E5C8A,color:#fff
+    style Store fill:#7B68EE,stroke:#4B3A9E,color:#fff
+    style Agent fill:#50C878,stroke:#2E7D4E,color:#fff
+    style User fill:#FFB6C1,stroke:#C85A6E,color:#000
+    style Response fill:#FFB6C1,stroke:#C85A6E,color:#000

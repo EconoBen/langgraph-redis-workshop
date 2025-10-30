@@ -1,7 +1,9 @@
 ---
 title: Building Stateful AI Agents
 sub_title: Memory Systems and Semantic Caching with LangGraph and Redis
-author: Ben Labaschin | Workhelix
+author: Ben Labaschin | Principal Machine Learning Engineer | Workhelix
+theme:
+  path: themes/large-text.yaml
 options:
   end_slide_shorthand: true
 ---
@@ -9,9 +11,34 @@ options:
 # Building Stateful AI Agents
 ## Memory Systems and Semantic Caching with LangGraph and Redis
 
-**Ben Labaschin** | Workhelix | [@EconoBen](https://github.com/EconoBen) | [econoben.dev](https://econoben.dev)
+<!-- column_layout: [1, 1] -->
 
-🔗 **github.com/EconoBen/langgraph-redis-workshop**
+<!-- column: 0 -->
+
+**Connect:** \
+\
+🐙 @EconoBen (github.com/EconoBen) \
+🌐 econoben.dev
+
+
+**Workshop Repository:**
+github.com/EconoBen/langgraph-redis-workshop
+
+
+**Agentic Books:**
+
+What Are AI Agents? \
+ISBN: 9781098159726
+
+Managing Memory for LLM Agents \
+ISBN: 9798341661257
+
+
+<!-- column: 1 -->
+
+![Memory Architecture](images/memory-system.png)
+
+<!-- reset_layout -->
 
 ---
 
@@ -51,14 +78,11 @@ speaker_note: |
 <!-- column: 0 -->
 
 **My Background:**
-- Data Scientist turned Machine Learning Engineer
+- Principal Machine Learning Engineer
 - Workhelix: AI and labor productivity
 
 **My Mission**:
-Understanding what makes workers more productive and empowering organizations to leverage that understanding.
-
-**This Workshop**:
-One small step toward empowering leadership and employees to use AI correctly—demonstrating fundamental patterns that enable productive AI agents.
+To understand what makes workers more productive and to empower organizations to leverage that understanding.
 
 <!-- column: 1 -->
 
@@ -71,6 +95,31 @@ speaker_note: |
   At my job at Workhelix, I'm tasked with thinking about AI and labor productivity. I'm a reformed data scientist who now focuses on machine learning engineering. But I retain a lot of my learnings from that time, the fundamentals of which were this: as data scientists, our job is to help businesses make better decisions and choices to either reduce costs, increase revenue, or increase efficiency which ultimately leads to one of those two outcomes.
 
   In this workshop, I'll be demonstrating to you how to build AI agents that not only retain that mindset, but actually help businesses make better decisions and choices to either reduce costs, increase revenue, or increase efficiency which ultimately leads to one of those two outcomes.
+-->
+
+---
+
+# Why Memory Systems?
+
+<!-- column_layout: [2, 1] -->
+
+<!-- column: 0 -->
+
+**Doing More with Less:**
+- Context is expensive
+- Forgetting is expensive
+
+**This Workshop**:
+One small step toward empowering leadership and employees to use AI correctly—demonstrating fundamental patterns that enable productive AI agents.
+no
+<!-- column: 1 -->
+
+![Memory Systems](images/managing_memory.png)
+
+<!-- reset_layout -->
+
+<!-- speaker_note:
+After doing research for this book, I came to the conclusion that memory systems are the key to building productive AI agents and that doing more with the same or less context is key to the future of working with AI.
 -->
 
 ---
@@ -130,18 +179,11 @@ cd langgraph-redis-workshop
 **Setup environment:**
 
 ```bash
-# Create virtual environment with uv
-uv venv --python python3.12
-source .venv/bin/activate
-
-# Install dependencies
-uv pip install -e .
-
 # Start Redis
 docker-compose up -d
 
 # Launch Jupyter
-jupyter lab
+jupyter notebook
 ```
 
 **Repository**: github.com/EconoBen/langgraph-redis-workshop
@@ -1077,7 +1119,5 @@ else:
 **Ben Labaschin** | Workhelix | [@EconoBen](https://github.com/EconoBen)
 
 🔗 **github.com/EconoBen/langgraph-redis-workshop**
-
-**Remember**: Understanding what works, beyond the hype, and empowering organizations to leverage that understanding.
 
 ---

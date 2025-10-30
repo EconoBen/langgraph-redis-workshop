@@ -1,0 +1,25 @@
+# Extend the dark theme and only increase font sizes
+extends: dark
+
+slide_title:
+  font_size: 2
+
+intro_slide:
+  title:
+    font_size: 2
+  subtitle:
+    font_size: 2
+
+headings:
+  h1:
+    font_size: 2
+  h2:
+    font_size: 2
+  h3:
+    font_size: 2
+  h4:
+    font_size: 2
+  h5:
+    font_size: 2
+  h6:
+    font_size: 2
