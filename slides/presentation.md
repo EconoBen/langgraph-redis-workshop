@@ -9,7 +9,7 @@ options:
 # Building Stateful AI Agents
 ## Memory Systems and Semantic Caching with LangGraph and Redis
 
-**Ben Labaschin** | Workhelix | [@EconoBen](https://github.com/EconoBen)
+**Ben Labaschin** | Workhelix | [@EconoBen](https://github.com/EconoBen) | [econoben.dev](https://econoben.dev)
 
 🔗 **github.com/EconoBen/langgraph-redis-workshop**
 
@@ -23,6 +23,13 @@ options:
 
 *Source: [VentureBeat, October 2024](https://venturebeat.com/ai/ai-is-tearing-companies-apart-writer-ai-ceo-slams-fortune-500-leaders-for)*
 
+<!--
+speaker_note: |
+  Recently, an article was posted in my work Slack about how half of fortune 500 executives believe AI isn't helping their organizations.
+
+  Now I'm not entirely sold by the validity of the survey, but taking that stat at face value I'm liable to agree: most AI products probably aren't helping how employees work.
+-->
+
 ---
 
 # The Problem Isn't the Technology
@@ -33,17 +40,38 @@ options:
 
 **The core issue**: Misunderstanding the nature of AI as organizational capability, not infrastructure deployment.
 
+<!-- speaker_note: That's because most business leaders are treating GenAI like any other IT product, when it's much different. -->
+
 ---
 
-# Workhelix: Beyond the Hype
+# Who I am and what I do
 
-**Our Mission**:
-Understanding what makes workers more productive, beyond the hype, and empowering organizations to leverage that understanding.
+<!-- column_layout: [2, 1] -->
+
+<!-- column: 0 -->
+
+**My Background:**
+- Data Scientist turned Machine Learning Engineer
+- Workhelix: AI and labor productivity
+
+**My Mission**:
+Understanding what makes workers more productive and empowering organizations to leverage that understanding.
 
 **This Workshop**:
 One small step toward empowering leadership and employees to use AI correctly—demonstrating fundamental patterns that enable productive AI agents.
 
-**Focus**: Implementation patterns that work, not promises that don't.
+<!-- column: 1 -->
+
+![](images/profile.png)
+
+<!-- reset_layout -->
+
+<!--
+speaker_note: |
+  At my job at Workhelix, I'm tasked with thinking about AI and labor productivity. I'm a reformed data scientist who now focuses on machine learning engineering. But I retain a lot of my learnings from that time, the fundamentals of which were this: as data scientists, our job is to help businesses make better decisions and choices to either reduce costs, increase revenue, or increase efficiency which ultimately leads to one of those two outcomes.
+
+  In this workshop, I'll be demonstrating to you how to build AI agents that not only retain that mindset, but actually help businesses make better decisions and choices to either reduce costs, increase revenue, or increase efficiency which ultimately leads to one of those two outcomes.
+-->
 
 ---
 
