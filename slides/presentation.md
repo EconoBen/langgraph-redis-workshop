@@ -6,7 +6,7 @@ options:
   end_slide_shorthand: true
 ---
 
-# Practical AI Agent Architecture
+# Building Stateful AI Agents
 ## Memory Systems and Semantic Caching with LangGraph and Redis
 
 **Ben Labaschin** | Workhelix | [@EconoBen](https://github.com/EconoBen)
@@ -87,6 +87,36 @@ Understanding agent architecture: memory systems, cost optimization, and measura
 | 30-40 min | **Caching Theory** | Redis semantic caching, similarity metrics |
 | 40-50 min | **Exercise 2** | Implement semantic caching |
 | 50-60 min | **Exercise 3** | Measure optimization impact |
+
+---
+
+# Follow Along: Setup Instructions
+
+**Clone the workshop repository:**
+
+```bash
+git clone https://github.com/EconoBen/langgraph-redis-workshop.git
+cd langgraph-redis-workshop
+```
+
+**Setup environment:**
+
+```bash
+# Create virtual environment with uv
+uv venv --python python3.12
+source .venv/bin/activate
+
+# Install dependencies
+uv pip install -e .
+
+# Start Redis
+docker-compose up -d
+
+# Launch Jupyter
+jupyter lab
+```
+
+**Repository**: github.com/EconoBen/langgraph-redis-workshop
 
 ---
 
@@ -1013,7 +1043,7 @@ else:
 
 # Thank You
 
-## Practical AI Agent Architecture
+## Building Stateful AI Agents
 ### Memory Systems and Semantic Caching with LangGraph and Redis
 
 **Ben Labaschin** | Workhelix | [@EconoBen](https://github.com/EconoBen)
