@@ -6,7 +6,9 @@
 >
 > **— May Habib, CEO, Writer AI** | [TED AI Conference 2024](https://venturebeat.com/ai/ai-is-tearing-companies-apart-writer-ai-ceo-slams-fortune-500-leaders-for)
 
-**Workshop Duration:** 60 minutes | **Level:** Intermediate | **Last Updated:** January 2025
+**Workshop Duration:** 60 minutes | **Level:** Intermediate | **Presented at:** ODSC West 2025
+
+📺 **Watch the talk:** [Building Stateful AI Agents: Memory Management and Optimization with LangGraph and Redis](https://www.youtube.com/watch?v=Kbd0ybX-knU)
 
 ## The Problem
 
@@ -273,7 +275,8 @@ MIT License - See [LICENSE](LICENSE) for details
 
 **Ben Labaschin**
 - GitHub: [@EconoBen](https://github.com/EconoBen)
-- Workshop Date: [Your Conference/Event Name]
+- Website: [econoben.dev](https://econoben.dev)
+- Talk: [Building Stateful AI Agents with LangGraph and Redis (ODSC West 2025)](https://www.youtube.com/watch?v=Kbd0ybX-knU)
 
 ## 📄 Citation
 
